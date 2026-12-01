@@ -9,7 +9,7 @@ $\(\nabla f(u, v) = \mathbf{0}\)$
 Геометрически это означает, что вектор $\(\mathbf{p}(u, v) - \mathbf{q}\)$ ортогонален касательной плоскости в точке $\(\mathbf{p}(u, v)\)$:
 $\(g_{1}(u,v)=(\mathbf{p}(u,v)-\mathbf{q})\cdot \mathbf{p}_{u}=0\), $\(\g_{2}(u,v)=(\mathbf{p}(u,v)-\mathbf{q})\cdot \mathbf{p}_{v}=0,\)$
 где $\(\mathbf{p}_u = \frac{\partial \mathbf{p}}{\partial u}\)$ и $\(\mathbf{p}_v = \frac{\partial \mathbf{p}}{\partial v}\)$.
-
+ 
 2. Итерационный шаг метода Ньютона (оптимизация \(f\))
 
 Обозначим \(\mathbf{x} = (u, v)^T\). На каждой итерации \(k\) решаем систему линейных уравнений для приращения \(\Delta \mathbf{x}_k\):
