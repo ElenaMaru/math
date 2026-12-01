@@ -4,7 +4,7 @@
 
 Пусть поверхность задана параметрически $\(\mathbf{p}(u, v) \in \mathbb{R}^3\)$, $\((u, v) \in \Omega \subset \mathbb{R}^2\)$. Задача поиска ближайшей точки на поверхности имеет вид:
 $$
-\min_{u,v} f(u,v), \quad f(u,v) = \frac{1}{2} \|\mathbf{p}(u,v) - \mathbf{q}\|^{2}
+\min_{u,v} f(u,v), \quad f(u,v) = \frac{1}{2} \|\mathbf{p}(u,v)-\mathbf{q}\|^{2}
 $$
 В точке минимума градиент равен нулю: 
 $$
