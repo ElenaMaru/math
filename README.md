@@ -1,5 +1,5 @@
 # Портфолио проектов Марушкиной Е.П. математик-программист / инженер-математик
 | Название проекта | Описание |
 | --- | --- |
-| [sf_cill](https://github.com/ElenaMaru/math/tree/main/sf_cill) | Поиск проекции точки на заданную поверхность. | 
-| [per_pl](https://github.com/ElenaMaru/math/tree/main/per_pl) | Поиск линии пересечения двух плоскостей. |
+| [sf_cill](https://github.com/ElenaMaru/math/tree/main/sf_cill) | Поиск проекции точки на заданную поверхность. Заданы две поверхности: сфера и цилиндр. | 
+| [per_pl](https://github.com/ElenaMaru/math/tree/main/per_pl) | Поиск линии пересечения двух плоскостей в трехмерном пространстве. |
