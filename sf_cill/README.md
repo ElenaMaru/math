@@ -7,14 +7,14 @@ $\min_{u,v} f(u,v), \quad f(u,v) = \frac{1}{2} \|\mathbf{p}(u,v)-\mathbf{q}\|^{2
 В точке минимума градиент равен нулю: 
 $\(\nabla f(u, v) = \mathbf{0}\)$
 Геометрически это означает, что вектор $\(\mathbf{p}(u, v) - \mathbf{q}\)$ ортогонален касательной плоскости в точке $\(\mathbf{p}(u, v)\)$:
-$g_{1}(u,v)=(\mathbf{p}(u,v)-\mathbf{q})\cdot \mathbf{p}_{u}=0$ , 
+$g_{1}(u,v)=(\mathbf{p}(u,v)-\mathbf{q})\cdot \mathbf{p}_{u}=0$, 
 $g_{2}(u,v)=(\mathbf{p}(u,v)-\mathbf{q})\cdot \mathbf{p}_{v}=0$
 где $\(\mathbf{p}_u = \frac{\partial \mathbf{p}}{\partial u}\)$ и $\(\mathbf{p}_v = \frac{\partial \mathbf{p}}{\partial v}\)$.
  
 2. Итерационный шаг метода Ньютона (оптимизация \(f\))
 
-Обозначим \(\mathbf{x} = (u, v)^T\). На каждой итерации \(k\) решаем систему линейных уравнений для приращения \(\Delta \mathbf{x}_k\):
-\(H_{f}(\mathbf{x}_{k})\,\Delta \mathbf{x}_{k}=-\nabla f(\mathbf{x}_{k}),\qquad \mathbf{x}_{k+1}=\mathbf{x}_{k}+\alpha _{k}\Delta \mathbf{x}_{k},\)
+Обозначим $\(\mathbf{x} = (u, v)^T\)$. На каждой итерации $\(k\)$ решаем систему линейных уравнений для приращения $\(\Delta \mathbf{x}_k\)$:
+$\(H_{f}(\mathbf{x}_{k})\,\Delta \mathbf{x}_{k}=-\nabla f(\mathbf{x}_{k}),\qquad \mathbf{x}_{k+1}=\mathbf{x}_{k}+\alpha _{k}\Delta \mathbf{x}_{k},\)$
 где:
 • \(\nabla f = \begin{pmatrix} (\mathbf{p} - \mathbf{q}) \cdot \mathbf{p}_u \\ (\mathbf{p} - \mathbf{q}) \cdot \mathbf{p}_v \end{pmatrix}\) — градиент,
 • \(H_{f}\) — матрица Гессе размером \(2 \times 2\) с элементами:
