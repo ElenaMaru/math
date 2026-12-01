@@ -1,6 +1,6 @@
 Поиск ортогональной (ближайшей) проекции точки $\mathbf{q} \in \mathbb{R}^3$ на поверхность $\(S\)$ методом Ньютона сводится к задаче минимизации квадрата расстояния или решению системы нелинейных уравнений. 
 
-![Интерфейс 1](https://github.com/ElenaMaru/pet-projects-System-Analyst/blob/main/vintage/file/1.jpg)
-![Интерфейс 1](https://github.com/ElenaMaru/pet-projects-System-Analyst/blob/main/vintage/file/1.jpg)
-![Интерфейс 1](https://github.com/ElenaMaru/pet-projects-System-Analyst/blob/main/vintage/file/1.jpg)
-![Интерфейс 1](https://github.com/ElenaMaru/pet-projects-System-Analyst/blob/main/vintage/file/1.jpg)
+![1](https://github.com/ElenaMaru/math/blob/main/sf_cill/1.jpg)
+![2](https://github.com/ElenaMaru/math/blob/main/sf_cill/2.jpg)
+![3](https://github.com/ElenaMaru/math/blob/main/sf_cill/3.jpg)
+![4](https://github.com/ElenaMaru/math/blob/main/sf_cill/4.jpg)
