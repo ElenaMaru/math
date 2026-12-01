@@ -3,13 +3,9 @@
 1. Постановка задачи через минимизацию расстояния
 
 Пусть поверхность задана параметрически $\(\mathbf{p}(u, v) \in \mathbb{R}^3\)$, $\((u, v) \in \Omega \subset \mathbb{R}^2\)$. Задача поиска ближайшей точки на поверхности имеет вид:
-$$
-\min_{u,v} f(u,v), \quad f(u,v) = \frac{1}{2} \|\mathbf{p}(u,v)-\mathbf{q}\|^{2}
-$$
+$\min_{u,v} f(u,v), \quad f(u,v) = \frac{1}{2} \|\mathbf{p}(u,v)-\mathbf{q}\|^{2}$
 В точке минимума градиент равен нулю: 
-$$
-\(\nabla f(u, v) = \mathbf{0}\). 
-$$
+$\(\nabla f(u, v) = \mathbf{0}\)$
 Геометрически это означает, что вектор \(\mathbf{p}(u, v) - \mathbf{q}\) ортогонален касательной плоскости в точке \(\mathbf{p}(u, v)\):
 $$
 \(g_{1}(u,v)=(\mathbf{p}(u,v)-\mathbf{q})\cdot \mathbf{p}_{u}=0,\qquad g_{2}(u,v)=(\mathbf{p}(u,v)-\mathbf{q})\cdot \mathbf{p}_{v}=0,\)
