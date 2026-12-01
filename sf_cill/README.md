@@ -7,7 +7,12 @@ $\min_{u,v} f(u,v), \quad f(u,v) = \frac{1}{2} \|\mathbf{p}(u,v)-\mathbf{q}\|^{2
 В точке минимума градиент равен нулю: 
 $\(\nabla f(u, v) = \mathbf{0}\)$
 Геометрически это означает, что вектор $\(\mathbf{p}(u, v) - \mathbf{q}\)$ ортогонален касательной плоскости в точке $\(\mathbf{p}(u, v)\)$:
-Система уравнений: $g_{1}(u,v)=(\mathbf{p}(u,v)-\mathbf{q})\cdot \mathbf{p}_{u}=0$, $g_{2}(u,v)=(\mathbf{p}(u,v)-\mathbf{q})\cdot \mathbf{p}_{v}=0$.
+$$
+\begin{aligned}
+g_{1}(u,v) &= (\mathbf{p}(u,v)-\mathbf{q})\cdot \mathbf{p}_{u} = 0, \\
+g_{2}(u,v) &= (\mathbf{p}(u,v)-\mathbf{q})\cdot \mathbf{p}_{v} = 0.
+\end{aligned}
+$$
 где $\(\mathbf{p}_u = \frac{\partial \mathbf{p}}{\partial u}\)$ и $\(\mathbf{p}_v = \frac{\partial \mathbf{p}}{\partial v}\)$.
  
 2. Итерационный шаг метода Ньютона (оптимизация \(f\))
